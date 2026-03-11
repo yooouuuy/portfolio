@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yahia Kaouha | Web Developer — Algeria</title>
+    <meta name="description"
+        content="Portfolio of Yahia Kaouha, a young Algerian web developer building practical digital solutions with Python and modern web technologies.">
+    <!-- Fonts: Syne for display, Space Grotesk for geometric body, JetBrains Mono for technical accents -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="scroll-progress"></div>
+    <div class="custom-cursor"></div>
+    <div class="noise-overlay"></div>
+    <div class="grid-background"></div>
+    <div class="floating-glow"></div>
+
+    <div class="lang-switcher reveal">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ar">AR</button>
+        <button class="lang-btn" data-lang="fr">FR</button>
+    </div>
+
+    <nav class="nav-container reveal">
+        <div class="nav-logo">YK.</div>
+        <div class="nav-links">
+            <a href="#about" data-i18n="nav-about">About</a>
+            <a href="#projects" data-i18n="nav-work">Work</a>
+            <a href="#skills" data-i18n="nav-skills">Skills</a>
+        </div>
+        <a href="#contact" class="nav-cta" data-i18n="nav-cta">Let's Talk</a>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="hero-tag reveal" data-i18n="hero-tag">WEB DEVELOPER — ALGERIA</span>
+                    <h1 class="hero-title reveal" data-i18n="hero-title">Yahia<br>Kaouha</h1>
+                    <p class="hero-subtitle reveal" data-i18n="hero-subtitle">Building practical digital solutions for real businesses.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="grid-layout">
+                    <div class="section-label reveal" data-i18n="about-label">ABOUT</div>
+                    <div class="reveal">
+                        <p class="section-text large" data-i18n="about-text">Young Algerian developer focused on Python and web technologies. I
+                            build modern websites and web applications that solve real-world problems for businesses and
+                            institutions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="education-section section-padding">
+            <div class="container">
+                <div class="grid-layout">
+                    <div class="section-label reveal" data-i18n="edu-label">EDUCATION & ACHIEVEMENTS</div>
+                    <div class="achievements-grid">
+                        <div class="achievement-card reveal">
+                            <span class="card-tag" data-i18n="cert-tag">CERTIFICATION</span>
+                            <h3 data-i18n="cert-title">Professional Python Certification — Afaq Learning Academy</h3>
+                        </div>
+                        <div class="achievement-card reveal">
+                            <span class="card-tag" data-i18n="comp-tag">COMPETITION</span>
+                            <h3 data-i18n="comp-title">International Computer Science Competition (ICSC) 2025</h3>
+                            <p class="card-accent" data-i18n="comp-accent">Top 20% Worldwide</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-label reveal" data-i18n="work-label">FEATURED WORK</div>
+                <div class="featured-project-container reveal">
+                    <div class="featured-info">
+                        <span class="project-tag" data-i18n="than-tag">EDUCATIONAL PLATFORM</span>
+                        <h2 class="featured-title" data-i18n="than-title">Thanawiyati</h2>
+                        <p class="featured-context" data-i18n="than-context">Built for the UNESCWA Arab Competition & official website for
+                            El-Hayet High School.</p>
+                        <p class="featured-description" data-i18n="than-desc">Provides structured academic content and digital learning
+                            resources for students, streamlining access to educational materials.</p>
+                        <a href="https://thanawiyati.afaqio.com/" target="_blank" class="project-btn">
+                            <span data-i18n="than-btn">Visit Project</span>
+                            <span class="arrow">→</span></a>
+                    </div>
+                </div>
+
+                <div class="section-label reveal" style="margin-top: 100px;" data-i18n="selected-label">SELECTED PROJECTS</div>
+                <div class="projects-grid">
+                    <div class="project-card reveal">
+                        <div class="p-card-header">
+                            <span class="p-tag" data-i18n="p1-tag">MEDICAL APP</span>
+                        </div>
+                        <h3 data-i18n="p1-title">Laboratory Test Results Platform</h3>
+                        <p data-i18n="p1-desc">Secure patient access system using QR codes and result numbers for medical test data.</p>
+                    </div>
+                    <div class="project-card reveal">
+                        <div class="p-card-header">
+                            <span class="p-tag" data-i18n="p2-tag">FOODTECH</span>
+                        </div>
+                        <h3 data-i18n="p2-title">Digital Restaurant Menu & Ordering</h3>
+                        <p data-i18n="p2-desc">Contactless QR-based system for seamless digital menu browsing and ordering.</p>
+                    </div>
+                    <div class="project-card reveal project-wip">
+                        <div class="p-card-header">
+                            <span class="p-tag" data-i18n="p3-tag">HEALTHCARE — SECRET</span>
+                        </div>
+                        <h3 data-i18n="p3-title">Pharmacy & Medicine Application</h3>
+                        <p data-i18n="p3-desc">Confidential medical technology underdevelopment. Details restricted until official release.
+                        </p>
+                        <div class="wip-status-badge" data-i18n="p3-badge">STILL IN PROGRESS</div>
+                    </div>
+                    <div class="project-card reveal">
+                        <div class="p-card-header">
+                            <span class="p-tag" data-i18n="p4-tag">E-COMMERCE</span>
+                        </div>
+                        <h3 data-i18n="p4-title">Customizable E-Commerce Platform</h3>
+                        <p data-i18n="p4-desc">Full online store system with robust product, order, and content management tools.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="grid-layout">
+                    <div class="section-label reveal" data-i18n="skills-label">SKILLS</div>
+                    <div class="skills-content">
+                        <p class="section-text large reveal" data-i18n="skills-text">Technical expertise focused on efficiency and scalability.
+                        </p>
+                        <div class="skills-grid reveal">
+                            <div class="skill-card">
+                                <div class="skill-icon">P</div>
+                                <h3 data-i18n="s1-title">Python Development</h3>
+                                <p data-i18n="s1-desc">Mastering robust logic and backend efficiency for complex data-driven systems.</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon">W</div>
+                                <h3 data-i18n="s2-title">Web Solutions</h3>
+                                <p data-i18n="s2-desc">Building end-to-end modern web applications with frontend/backend synergy.</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon">D</div>
+                                <h3 data-i18n="s3-title">Database Systems</h3>
+                                <p data-i18n="s3-desc">Expert integration of scalable database solutions to ensure high availability.</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon">B</div>
+                                <h3 data-i18n="s4-title">Business-Focused</h3>
+                                <p data-i18n="s4-desc">Strategically designing custom software that tackles specific enterprise overheads.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="contact-box reveal">
+                    <h2 class="contact-box-title" data-i18n="contact-title">Let's build something.</h2>
+                    <p class="contact-box-subtitle" data-i18n="contact-subtitle">Currently available for new projects and collaborations.</p>
+                    <div class="contact-socials">
+                        <a href="https://github.com/yooouuuy" target="_blank" class="social-icon-btn"><i
+                                class="fab fa-github"></i></a>
+                        <a href="https://www.instagram.com/dzw_developer/?__pwa=1" target="_blank" class="social-icon-btn"><i
+                                class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer-section section-padding">
+            <div class="container footer-content">
+                <div class="footer-left">
+                    <div class="nav-logo">YK.</div>
+                    <p data-i18n="footer-rights">© 2026 Yahia Kaouha. All rights reserved.</p>
+                </div>
+
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
