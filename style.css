@@ -328,11 +328,6 @@ body {
     text-align: right;
 }
 
-@media (max-width: 768px) {
-    [dir="rtl"] .grid-layout {
-        grid-template-columns: 1fr;
-    }
-}
 
 /* Hero Section */
 .hero-section {
@@ -696,34 +691,97 @@ body {
 
 
 @media (max-width: 768px) {
+    :root {
+        --section-gap: 80px;
+    }
+
     .container {
-        padding: 0 24px;
+        padding: 0 20px;
     }
 
     .nav-container {
-        padding: 20px 24px;
+        padding: 12px 20px;
+        top: 15px;
+        gap: 20px;
+    }
+
+    .nav-logo {
+        font-size: 20px;
+    }
+
+    .nav-cta {
+        padding: 6px 16px;
+        font-size: 12px;
     }
 
     .nav-links {
         display: none;
     }
 
+    .lang-switcher {
+        top: 15px;
+        left: 15px;
+    }
+
+    [dir="rtl"] .lang-switcher {
+        left: 15px;
+    }
+
     .grid-layout {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    /* Override the higher specificity of the RTL desktop grid layout */
+    [dir="rtl"] .grid-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .achievements-grid,
+    .projects-grid {
         grid-template-columns: 1fr;
         gap: 20px;
     }
 
     .hero-title {
-        font-size: 80px;
+        font-size: clamp(40px, 12vw, 80px);
+        margin-bottom: 20px;
+    }
+
+    .hero-subtitle {
+        font-size: 16px;
+    }
+
+    .featured-info {
+        padding: 40px 24px;
+    }
+
+    .featured-title {
+        font-size: clamp(28px, 8vw, 40px);
+    }
+
+    .project-card,
+    .achievement-card,
+    .skill-card {
+        padding: 30px 24px;
+    }
+
+    .section-text.large {
+        font-size: 20px;
     }
 
     .contact-box {
-        padding: 60px 24px;
+        padding: 60px 20px;
+    }
+
+    .contact-box-title {
+        font-size: clamp(28px, 8vw, 48px);
     }
 
     .footer-content {
         flex-direction: column;
-        gap: 40px;
+        gap: 30px;
         text-align: center;
+        padding-top: 40px;
     }
 }
